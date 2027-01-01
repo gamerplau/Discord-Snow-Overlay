@@ -17,9 +17,7 @@
 
 ## Запуск
 
-Откройте `Snow_overlay.exe`
-
-На 32-битной Windows замените `Framework64` на `Framework`.
+Откройте `Snow.exe`
 
 ## Горячие клавиши
 
