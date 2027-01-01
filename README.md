@@ -15,14 +15,9 @@
 - Discord
 - `.NET Framework 4.x` (уже встроен в Windows)
 
-## Сборка и запуск
+## Запуск
 
-Откройте терминал в папке с `SnowOverlay.cs` и выполните:
-
-```cmd
-C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /optimize+ /out:snow.exe /r:System.Windows.Forms.dll,System.Drawing.dll SnowOverlay.cs
-snow.exe
-```
+Откройте Snow_overlay.exe
 
 На 32-битной Windows замените `Framework64` на `Framework`.
 
